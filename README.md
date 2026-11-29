@@ -179,13 +179,6 @@ Nhờ tách biệt hoàn toàn lớp dữ liệu và giao diện, việc bổ su
 
 <div align="center">
 
-![Cò Em — Việt Phục Remix 3D Footer](./public/readme-wave-footer.svg)
-
-<br />
-
-<sub>
-  <strong>Cò Em — Việt Phục Remix</strong> · Dẫn dắt bởi Cò Em<br />
-  <a href="#đội-ngũ-phát-triển-team">Đội ngũ phát triển</a> · <a href="#1-tổng-quan--tính-năng-nổi-bật">Tính năng</a> · <a href="#2-kiến-trúc-hệ-thống--bảo-mật">Kiến trúc</a> · <a href="#4-hướng-dẫn-cài-đặt--khởi-chạy">Cài đặt</a>
-</sub>
+![Cò Em — Việt Phục Remix Footer](./public/readme-wave-footer.svg)
 
 </div>
