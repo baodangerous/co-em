@@ -1,41 +1,192 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" height="100%" role="img" aria-label="Cò Em - Việt Phục Remix Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" width="100%" height="100%" role="img" aria-label="Cò Em — Việt Phục Remix 3D Footer">
   <defs>
-    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#065f46" />
-      <stop offset="50%" stop-color="#0f766e" />
-      <stop offset="100%" stop-color="#b45309" />
+    <!-- BẢNG MÀU TỪ APP: Đêm Lục Bảo · Hổ Phách · Đất Nung · Khăn Rằn -->
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E1A" />
+      <stop offset="50%" stop-color="#101B2E" />
+      <stop offset="100%" stop-color="#064E3B" />
     </linearGradient>
-    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.45" />
-      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.35" />
+
+    <linearGradient id="fWaveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857" stop-opacity="0.48" />
+      <stop offset="50%" stop-color="#B45309" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#C2410C" stop-opacity="0.4" />
     </linearGradient>
-    <clipPath id="footerClip">
-      <rect width="1200" height="110" rx="16" />
+
+    <linearGradient id="fWaveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#064E3B" stop-opacity="0.92" />
+      <stop offset="48%" stop-color="#047857" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#92400E" stop-opacity="0.92" />
+    </linearGradient>
+
+    <linearGradient id="fGold3D" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7" />
+      <stop offset="45%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+
+    <linearGradient id="fMedallionTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18263F" />
+      <stop offset="100%" stop-color="#064E3B" />
+    </linearGradient>
+
+    <pattern id="fKhanRan" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#090D16" />
+      <rect x="6" width="6" height="6" fill="#FDFBF7" fill-opacity="0.82" />
+      <rect y="6" width="6" height="6" fill="#FDFBF7" fill-opacity="0.82" />
+      <rect x="6" y="6" width="6" height="6" fill="#090D16" />
+    </pattern>
+
+    <!-- CÒ EM 3D MINI GRADIENTS -->
+    <radialGradient id="fcBody" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#FDFBF7" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </radialGradient>
+    <linearGradient id="fcBeak" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="fcNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="fcNonLa" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FEF9C3" />
+      <stop offset="45%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="fcSeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="60%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </linearGradient>
+
+    <filter id="fDrop3D" x="-20%" y="-20%" width="145%" height="155%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#020617" flood-opacity="0.55" />
+    </filter>
+    <filter id="fGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="g" />
+      <feMerge>
+        <feMergeNode in="g" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="fClip">
+      <rect width="1200" height="156" rx="20" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#footerClip)">
-    <rect width="1200" height="110" fill="#06211a" />
-    <path d="M0,46 C260,12 460,82 740,42 C960,12 1080,68 1200,38 L1200,110 L0,110 Z" fill="url(#waveGrad2)">
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="156" fill="url(#fBg)" />
+
+    <!-- Sóng lụa 3D tầng sau -->
+    <path d="M0,74 C240,34 480,108 740,62 C960,24 1090,88 1200,56 L1200,156 L0,156 Z" fill="url(#fWaveBack)">
       <animate attributeName="d"
-        values="M0,46 C260,12 460,82 740,42 C960,12 1080,68 1200,38 L1200,110 L0,110 Z;
-                M0,34 C240,76 480,14 760,54 C980,82 1100,22 1200,48 L1200,110 L0,110 Z;
-                M0,46 C260,12 460,82 740,42 C960,12 1080,68 1200,38 L1200,110 L0,110 Z"
-        dur="7s" repeatCount="indefinite" />
+        values="M0,74 C240,34 480,108 740,62 C960,24 1090,88 1200,56 L1200,156 L0,156 Z;
+                M0,58 C260,98 500,34 760,78 C980,112 1100,42 1200,72 L1200,156 L0,156 Z;
+                M0,74 C240,34 480,108 740,62 C960,24 1090,88 1200,56 L1200,156 L0,156 Z"
+        dur="8s" repeatCount="indefinite" />
     </path>
-    <path d="M0,64 C280,92 520,34 800,68 C1000,90 1120,44 1200,64 L1200,110 L0,110 Z" fill="url(#waveGrad1)" opacity="0.85">
+
+    <!-- Sóng lụa 3D tầng trước -->
+    <path d="M0,96 C290,126 530,66 820,100 C1010,122 1125,74 1200,94 L1200,156 L0,156 Z" fill="url(#fWaveFront)">
       <animate attributeName="d"
-        values="M0,64 C280,92 520,34 800,68 C1000,90 1120,44 1200,64 L1200,110 L0,110 Z;
-                M0,72 C300,36 560,92 820,56 C1020,32 1120,80 1200,60 L1200,110 L0,110 Z;
-                M0,64 C280,92 520,34 800,68 C1000,90 1120,44 1200,64 L1200,110 L0,110 Z"
-        dur="5.5s" repeatCount="indefinite" />
+        values="M0,96 C290,126 530,66 820,100 C1010,122 1125,74 1200,94 L1200,156 L0,156 Z;
+                M0,108 C310,72 560,126 830,88 C1020,62 1125,112 1200,90 L1200,156 L0,156 Z;
+                M0,96 C290,126 530,66 820,100 C1010,122 1125,74 1200,94 L1200,156 L0,156 Z"
+        dur="6s" repeatCount="indefinite" />
     </path>
-    <text x="600" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#fef3c7">
-      Cò Em — Việt Phục Remix · Gìn giữ cốt cách xưa, Tự do thấu hiểu nay
+
+    <!-- Dải viền Khăn Rằn Nam Bộ đáy -->
+    <rect x="0" y="151" width="1200" height="5" fill="url(#fKhanRan)" opacity="0.6" />
+
+    <!-- BÊN TRÁI: HUY HIỆU 3D + CÒ EM VẪY CÁNH CHÀO TẠM BIỆT -->
+    <g transform="translate(88, 78)" filter="url(#fDrop3D)">
+      <!-- Đế tròn 3D nghiêng dưới huy hiệu -->
+      <ellipse cx="0" cy="48" rx="52" ry="12" fill="#92400E" />
+      <ellipse cx="0" cy="43" rx="52" ry="12" fill="url(#fMedallionTop)" stroke="#FBBF24" stroke-width="1.5" />
+      <circle cx="0" cy="-2" r="46" fill="url(#fMedallionTop)" stroke="url(#fGold3D)" stroke-width="2" />
+      <circle cx="0" cy="-2" r="39" fill="none" stroke="#34D399" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 3" />
+
+      <!-- Cò Em 3D thu nhỏ trong huy hiệu -->
+      <g transform="translate(-56, -54) scale(0.26)">
+        <animateTransform attributeName="transform" type="translate" values="-56,-54; -56,-58; -56,-54" dur="3.6s" repeatCount="indefinite" />
+        <path d="M 285 220 Q 340 240, 375 264 Q 345 272, 310 255 Q 295 240, 285 220 Z" fill="url(#fcNavy)" />
+        <path d="M 232 262 L 230 310 L 226 362" stroke="#F59E0B" stroke-width="7" stroke-linecap="round" fill="none" />
+        <path d="M 268 258 L 285 310 L 298 365" stroke="#D97706" stroke-width="6" stroke-linecap="round" fill="none" />
+        <path d="M 180 150 Q 166 192, 184 238 Q 202 272, 238 270 Q 252 276, 266 268 Q 282 248, 280 216 Q 276 170, 248 132 Z" fill="url(#fcBody)" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="0 186 150; -8 186 150; 0 186 150" dur="2s" repeatCount="indefinite" />
+          <path d="M 225 142 L 160 146 L 76 154 L 28 168 Q 18 178, 16 186 Q 18 192, 34 192 Q 24 202, 24 210 Q 28 216, 50 212 Q 40 224, 44 232 Q 52 236, 74 228 Q 66 242, 74 250 Q 86 252, 106 240 Q 102 254, 114 260 Q 128 258, 144 244 L 225 210 Z" fill="url(#fcNavy)" />
+          <path d="M 225 142 Q 186 146, 140 144 Q 90 146, 50 156 Q 28 164, 28 168 Q 42 178, 62 178 Q 82 188, 106 188 Q 126 198, 150 198 Q 170 206, 192 206 Q 214 212, 225 208 Z" fill="url(#fcBody)" />
+        </g>
+        <path d="M 186 156 Q 198 128, 216 98 L 240 90 Q 252 114, 260 142 L 224 142 Q 204 146, 186 156 Z" fill="url(#fcBody)" />
+        <path d="M 200 62 Q 208 26, 242 24 Q 260 24, 266 36 Q 274 38, 272 52 Q 268 66, 262 72 Q 258 90, 240 102 Q 216 110, 200 90 Z" fill="url(#fcBody)" />
+        <path d="M 204 64 Q 168 72, 144 110 Q 166 98, 214 74 Q 208 68, 204 64 Z" fill="url(#fcBeak)" />
+        <path d="M 166 114 Q 196 112, 234 84 Q 226 94, 218 100 Q 196 112, 166 114 Z" fill="#D97706" />
+        <circle cx="208" cy="53" r="8" fill="#0F172A" />
+        <circle cx="205.5" cy="49" r="3" fill="#FFFFFF" />
+        <circle cx="235" cy="51" r="7.5" fill="#0F172A" />
+        <circle cx="232.5" cy="47" r="2.8" fill="#FFFFFF" />
+        <g transform="translate(198, 2)">
+          <path d="M 35 2 L 68 33 Q 35 41, 2 33 Z" fill="url(#fcNonLa)" />
+          <ellipse cx="35" cy="33" rx="33" ry="6.5" fill="none" stroke="#B45309" stroke-width="1.2" />
+        </g>
+      </g>
+    </g>
+
+    <!-- BÊN PHẢI: KHỐI TRIỆN SON & NGỌC BÍCH 3D XOAY NHẸ -->
+    <g transform="translate(1078, 52)" filter="url(#fDrop3D)">
+      <animateTransform attributeName="transform" type="translate" values="1078,52; 1078,44; 1078,52" dur="4s" repeatCount="indefinite" />
+      <polygon points="44,12 56,5 56,47 44,54" fill="#7F1D1D" />
+      <polygon points="0,12 12,5 56,5 44,12" fill="#F87171" />
+      <rect x="0" y="12" width="44" height="42" rx="5" fill="url(#fcSeal)" stroke="#FCA5A5" stroke-width="1" />
+      <rect x="5" y="17" width="34" height="32" rx="2.5" fill="none" stroke="#FEF3C7" stroke-opacity="0.85" stroke-width="1.2" />
+      <text x="22" y="31" text-anchor="middle" font-family="'Noto Serif', Georgia, serif" font-size="10.5" font-weight="700" fill="#FEF3C7">DI SẢN</text>
+      <text x="22" y="43.5" text-anchor="middle" font-family="'Noto Serif', Georgia, serif" font-size="10.5" font-weight="700" fill="#FEF3C7">VIỆT</text>
+    </g>
+
+    <!-- NỘI DUNG TRUNG TÂM -->
+    <text x="602" y="54" text-anchor="middle" font-family="'Noto Serif', Georgia, serif" font-size="22" font-weight="700" fill="#451A03" opacity="0.75">
+      Cò Em — Việt Phục Remix
     </text>
-    <text x="600" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#a7f3d0">
+    <text x="600" y="52" text-anchor="middle" font-family="'Noto Serif', Georgia, serif" font-size="22" font-weight="700" fill="url(#fGold3D)">
+      Cò Em — Việt Phục Remix
+    </text>
+
+    <text x="600" y="79" text-anchor="middle" font-family="'Noto Serif', Georgia, serif" font-style="italic" font-size="14.5" fill="#FEF3C7">
+      "Gìn giữ cốt cách xưa — Tự do thấu hiểu nay" · 54 Dân Tộc Anh Em
+    </text>
+
+    <!-- Thanh phân cách vàng 3D -->
+    <rect x="370" y="93" width="460" height="2" rx="1" fill="#34D399" fill-opacity="0.35" />
+    <rect x="470" y="93" width="260" height="2" rx="1" fill="url(#fGold3D)" filter="url(#fGlow)" />
+
+    <text x="600" y="119" text-anchor="middle" font-family="'Be Vietnam Pro', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#D1FAE5">
       Phát triển bởi Nguyễn Lê Bảo Đăng (Nhóm trưởng) &amp; Lê Diễm Quỳnh Như
     </text>
+    <text x="600" y="138" text-anchor="middle" font-family="'Be Vietnam Pro', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#94A3B8">
+      Màu của Đất, Nắng, Lúa &amp; Khăn Rằn Phương Nam · Full-Stack Cultural Heritage Experience
+    </text>
+
+    <!-- Đom đóm lấp lánh -->
+    <g fill="#FEF3C7" filter="url(#fGlow)">
+      <circle cx="210" cy="42" r="2.2">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="995" cy="40" r="2.4" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.25;1" dur="3.4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="955" cy="115" r="2">
+        <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.7s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Viền khung ánh kim 3D -->
+    <rect x="1.5" y="1.5" width="1197" height="153" rx="18.5" fill="none" stroke="url(#fGold3D)" stroke-opacity="0.4" stroke-width="1.5" />
   </g>
 </svg>

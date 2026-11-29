@@ -1,21 +1,21 @@
 <div align="center">
 
-![Cò Em — Việt Phục Remix Banner](./public/readme-hero.svg)
+![Cò Em — Việt Phục Remix 3D Header](./public/readme-hero.svg)
 
 <br />
 
-[![React](https://img.shields.io/badge/React-19.0-0ea5e9?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-Strict-2563eb?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-8.3-7c3aed?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3-06b6d4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Express](https://img.shields.io/badge/Express-4.21-059669?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-[![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-f59e0b?style=for-the-badge&logo=firebase&logoColor=white)](https://firebase.google.com/)
-[![Gemini AI](https://img.shields.io/badge/Google_GenAI-Gemini_Proxy-8b5cf6?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
+[![React](https://img.shields.io/badge/React-19.0-047857?style=for-the-badge&logo=react&logoColor=FEF3C7)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Strict-101B2E?style=for-the-badge&logo=typescript&logoColor=FBBF24)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-8.3-B45309?style=for-the-badge&logo=vite&logoColor=FEF3C7)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3-059669?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF)](https://tailwindcss.com/)
+[![Express](https://img.shields.io/badge/Express-SQLite_WAL-064E3B?style=for-the-badge&logo=express&logoColor=D1FAE5)](https://expressjs.com/)
+[![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-C2410C?style=for-the-badge&logo=firebase&logoColor=FEF3C7)](https://firebase.google.com/)
+[![Gemini AI](https://img.shields.io/badge/Google_GenAI-Gemini_Proxy-92400E?style=for-the-badge&logo=googlegemini&logoColor=FEF3C7)](https://ai.google.dev/)
 
 <p>
   <strong>Trải nghiệm kể chuyện văn hóa, khảo cứu và phối thử trang phục truyền thống Việt Nam</strong><br />
-  dẫn dắt bởi nhân vật <strong>Cò Em</strong> — tôn vinh di sản nếp áo <strong>54 dân tộc anh em</strong> trên dải đất hình chữ S.<br />
-  <em>"Gìn giữ cốt cách xưa — Tự do thấu hiểu nay"</em>
+  dẫn dắt bởi linh vật 3D <strong>Cò Em</strong> — tôn vinh di sản nếp áo <strong>54 dân tộc anh em</strong> trên dải đất hình chữ S.<br />
+  <sub><em>"Màu của Đất, Nắng, Lúa và Khăn Rằn Phương Nam" · "Gìn giữ cốt cách xưa — Tự do thấu hiểu nay"</em></sub>
 </p>
 
 </div>
@@ -179,6 +179,13 @@ Nhờ tách biệt hoàn toàn lớp dữ liệu và giao diện, việc bổ su
 
 <div align="center">
 
-![Cò Em — Việt Phục Remix Footer](./public/readme-wave-footer.svg)
+![Cò Em — Việt Phục Remix 3D Footer](./public/readme-wave-footer.svg)
+
+<br />
+
+<sub>
+  <strong>Cò Em — Việt Phục Remix</strong> · Dẫn dắt bởi Cò Em · Ngọc Lục Bảo <code>#047857</code> &amp; Hổ Phách Lúa Chín <code>#F59E0B</code> &amp; Đêm Phương Nam <code>#080E1A</code><br />
+  <a href="#đội-ngũ-phát-triển-team">Đội ngũ phát triển</a> · <a href="#1-tổng-quan--tính-năng-nổi-bật">Tính năng</a> · <a href="#2-kiến-trúc-hệ-thống--bảo-mật">Kiến trúc</a> · <a href="#4-hướng-dẫn-cài-đặt--khởi-chạy">Cài đặt</a>
+</sub>
 
 </div>

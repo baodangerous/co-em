@@ -1,151 +1,495 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="100%" role="img" aria-label="Cò Em - Việt Phục Remix">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="100%" role="img" aria-label="Cò Em — Việt Phục Remix 3D Header">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#04241c" />
-      <stop offset="50%" stop-color="#0b3b30" />
-      <stop offset="100%" stop-color="#132536" />
+    <!-- BẢNG MÀU TỪ APP: Đêm Lục Bảo & Vàng Lúa Chín & Đất Nung & Khăn Rằn -->
+    <linearGradient id="appBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E1A" />
+      <stop offset="48%" stop-color="#101B2E" />
+      <stop offset="82%" stop-color="#064E3B" />
+      <stop offset="100%" stop-color="#080E1A" />
     </linearGradient>
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f59e0b" />
-      <stop offset="50%" stop-color="#fde68a" />
-      <stop offset="100%" stop-color="#f59e0b" />
-    </linearGradient>
-    <linearGradient id="ribbon1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0" />
-      <stop offset="35%" stop-color="#10b981" stop-opacity="0.35" />
-      <stop offset="65%" stop-color="#f59e0b" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
-    </linearGradient>
-    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.32" />
-      <stop offset="65%" stop-color="#f59e0b" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+
+    <radialGradient id="emeraldAura" cx="78%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.34" />
+      <stop offset="45%" stop-color="#047857" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#080E1A" stop-opacity="0" />
     </radialGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+
+    <radialGradient id="amberAura" cx="76%" cy="44%" r="36%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.36" />
+      <stop offset="55%" stop-color="#B45309" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#080E1A" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="gold3D" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7" />
+      <stop offset="32%" stop-color="#FBBF24" />
+      <stop offset="70%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+
+    <linearGradient id="jade3D" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="45%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#064E3B" />
+    </linearGradient>
+
+    <linearGradient id="pedestalTop" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#18263F" />
+      <stop offset="55%" stop-color="#064E3B" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+
+    <linearGradient id="pedestalSide" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#92400E" />
+      <stop offset="30%" stop-color="#F59E0B" />
+      <stop offset="65%" stop-color="#B45309" />
+      <stop offset="100%" stop-color="#451A03" />
+    </linearGradient>
+
+    <linearGradient id="cardSurface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18263F" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#101B2E" stop-opacity="0.92" />
+    </linearGradient>
+
+    <linearGradient id="silkWaveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857" stop-opacity="0" />
+      <stop offset="30%" stop-color="#059669" stop-opacity="0.28" />
+      <stop offset="70%" stop-color="#B45309" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="silkWaveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0" />
+      <stop offset="35%" stop-color="#10B981" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#FBBF24" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#C2410C" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Họa tiết Khăn Rằn Caro viền truyền thống -->
+    <pattern id="khanRanTrim" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#090D16" />
+      <rect x="6" width="6" height="6" fill="#FDFBF7" fill-opacity="0.85" />
+      <rect y="6" width="6" height="6" fill="#FDFBF7" fill-opacity="0.85" />
+      <rect x="6" y="6" width="6" height="6" fill="#090D16" />
+    </pattern>
+
+    <!-- CÒ EM 3D VOLUMETRIC GRADIENTS -->
+    <radialGradient id="coBody3D" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="45%" stop-color="#FDFBF7" />
+      <stop offset="78%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </radialGradient>
+
+    <linearGradient id="coNeck3D" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="45%" stop-color="#F8FAFC" />
+      <stop offset="85%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+
+    <linearGradient id="coBeakUpper3D" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="25%" stop-color="#FBBF24" />
+      <stop offset="68%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+
+    <linearGradient id="coBeakLower3D" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="52%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#92400E" />
+    </linearGradient>
+
+    <linearGradient id="coNavy3D" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="40%" stop-color="#0F172A" />
+      <stop offset="85%" stop-color="#080E1A" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <linearGradient id="coLeg3D" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FEF3C7" />
+      <stop offset="40%" stop-color="#F59E0B" />
+      <stop offset="85%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#92400E" />
+    </linearGradient>
+
+    <linearGradient id="nonLa3D" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FEF9C3" />
+      <stop offset="32%" stop-color="#FDE047" />
+      <stop offset="76%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#92400E" />
+    </linearGradient>
+
+    <linearGradient id="seal3D" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="55%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </linearGradient>
+
+    <!-- BỘ LỌC BÓNG ĐỔ & ÁNH SÁNG 3D -->
+    <filter id="drop3D" x="-20%" y="-20%" width="145%" height="155%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#020617" flood-opacity="0.55" />
+    </filter>
+    <filter id="soft3D" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="g" />
       <feMerge>
-        <feMergeNode in="blur" />
+        <feMergeNode in="g" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
-    <clipPath id="cardClip">
-      <rect x="0" y="0" width="1200" height="340" rx="22" />
+    <filter id="groundBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+
+    <clipPath id="heroFrame">
+      <rect x="0" y="0" width="1200" height="380" rx="24" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Nền sơn mài ngọc lục bảo -->
-    <rect width="1200" height="340" fill="url(#bgGrad)" />
+  <g clip-path="url(#heroFrame)">
+    <!-- 1. NỀN LỤC BẢO ĐÊM & HÀO QUANG BÌNH MINH -->
+    <rect width="1200" height="380" fill="url(#appBg)" />
+    <rect width="1200" height="380" fill="url(#emeraldAura)" />
+    <rect width="1200" height="380" fill="url(#amberAura)" />
 
-    <!-- Vầng hào quang trống đồng phía phải -->
-    <circle cx="965" cy="170" r="210" fill="url(#sunGlow)">
-      <animate attributeName="r" values="195;220;195" dur="7s" repeatCount="indefinite" />
-    </circle>
-
-    <!-- Họa tiết vòng tròn Trống Đồng xoay chậm -->
-    <g transform="translate(965, 170)" opacity="0.34" stroke="#fcd34d" fill="none">
-      <g>
-        <circle r="165" stroke-width="1.2" stroke-dasharray="6 8" />
-        <circle r="135" stroke-width="1" stroke-dasharray="2 6" />
-        <circle r="102" stroke-width="1.5" stroke-dasharray="14 6" />
-        <circle r="72" stroke-width="1" stroke-dasharray="4 4" />
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite" />
-      </g>
-      <g>
-        <circle r="150" stroke-width="1" stroke-dasharray="2 14" />
-        <polygon points="0,-54 11,-16 51,-16 18,7 30,45 0,22 -30,45 -18,7 -51,-16 -11,-16" stroke-width="1.2" opacity="0.7" />
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="40s" repeatCount="indefinite" />
-      </g>
+    <!-- Lưới phối cảnh 3D mờ phía xa (Perspective Grid Floor) -->
+    <g opacity="0.16" stroke="#34D399" stroke-width="0.9" fill="none">
+      <line x1="650" y1="290" x2="1200" y2="290" />
+      <line x1="600" y1="312" x2="1200" y2="312" />
+      <line x1="540" y1="340" x2="1200" y2="340" />
+      <line x1="480" y1="372" x2="1200" y2="372" />
+      <line x1="940" y1="265" x2="660" y2="380" />
+      <line x1="940" y1="265" x2="805" y2="380" />
+      <line x1="940" y1="265" x2="940" y2="380" />
+      <line x1="940" y1="265" x2="1075" y2="380" />
+      <line x1="940" y1="265" x2="1200" y2="372" />
     </g>
 
-    <!-- Dải lụa mềm uốn lượn phía dưới -->
-    <path d="M-40,290 C220,235 420,335 720,275 C960,230 1090,305 1240,265 L1240,350 L-40,350 Z" fill="url(#ribbon1)">
+    <!-- Dải lụa 3D đa tầng uốn lượn -->
+    <path d="M-30,320 C240,260 470,360 760,295 C980,248 1090,325 1230,285 L1230,385 L-30,385 Z" fill="url(#silkWaveBack)">
       <animate attributeName="d"
-        values="M-40,290 C220,235 420,335 720,275 C960,230 1090,305 1240,265 L1240,350 L-40,350 Z;
-                M-40,275 C240,325 460,235 730,290 C970,330 1090,245 1240,285 L1240,350 L-40,350 Z;
-                M-40,290 C220,235 420,335 720,275 C960,230 1090,305 1240,265 L1240,350 L-40,350 Z"
-        dur="9s" repeatCount="indefinite" />
+        values="M-30,320 C240,260 470,360 760,295 C980,248 1090,325 1230,285 L1230,385 L-30,385 Z;
+                M-30,305 C260,350 490,265 770,312 C990,352 1100,265 1230,305 L1230,385 L-30,385 Z;
+                M-30,320 C240,260 470,360 760,295 C980,248 1090,325 1230,285 L1230,385 L-30,385 Z"
+        dur="9.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M-30,342 C280,375 520,288 810,336 C1010,368 1115,305 1230,334 L1230,385 L-30,385 Z" fill="url(#silkWaveFront)">
+      <animate attributeName="d"
+        values="M-30,342 C280,375 520,288 810,336 C1010,368 1115,305 1230,334 L1230,385 L-30,385 Z;
+                M-30,328 C250,295 540,368 800,318 C1000,285 1120,354 1230,324 L1230,385 L-30,385 Z;
+                M-30,342 C280,375 520,288 810,336 C1010,368 1115,305 1230,334 L1230,385 L-30,385 Z"
+        dur="7.5s" repeatCount="indefinite" />
     </path>
 
-    <!-- Các hạt đom đóm / ánh vàng lấp lánh -->
-    <g fill="#fde68a" filter="url(#glow)">
-      <circle cx="140" cy="70" r="2.5">
-        <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite" />
-        <animate attributeName="cy" values="70;58;70" dur="4.4s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="760" cy="68" r="3">
-        <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.8s" repeatCount="indefinite" />
-        <animate attributeName="cy" values="68;80;68" dur="5s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="840" cy="245" r="2.2">
-        <animate attributeName="opacity" values="0.3;1;0.3" dur="3.8s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="1110" cy="95" r="2.8">
-        <animate attributeName="opacity" values="1;0.25;1" dur="4.1s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="670" cy="260" r="2">
-        <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.6s" repeatCount="indefinite" />
-      </circle>
-    </g>
+    <!-- Dải viền Khăn Rằn Nam Bộ mảnh tinh tế ở đỉnh -->
+    <rect x="0" y="0" width="1200" height="5" fill="url(#khanRanTrim)" opacity="0.55" />
 
-    <!-- Huy hiệu trên cùng -->
-    <g transform="translate(56, 44)">
-      <rect width="276" height="28" rx="14" fill="#10b981" fill-opacity="0.18" stroke="#34d399" stroke-opacity="0.5" />
-      <circle cx="18" cy="14" r="4.5" fill="#34d399">
-        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
+    <!-- =================================================================== -->
+    <!-- 2. CỤM TIÊU ĐỀ & THẺ THÔNG SỐ 3D NỔI BÊN TRÁI                       -->
+    <!-- =================================================================== -->
+
+    <!-- Huy hiệu 3D trên cùng -->
+    <g transform="translate(52, 34)" filter="url(#drop3D)">
+      <rect x="0" y="3" width="298" height="30" rx="15" fill="#064E3B" />
+      <rect x="0" y="0" width="298" height="30" rx="15" fill="#101B2E" stroke="#10B981" stroke-opacity="0.7" stroke-width="1.2" />
+      <circle cx="19" cy="15" r="5" fill="#34D399" filter="url(#glowSoft)">
+        <animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite" />
       </circle>
-      <text x="32" y="18.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#a7f3d0" letter-spacing="0.6">
+      <text x="34" y="19.5" font-family="'Be Vietnam Pro', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#D1FAE5" letter-spacing="0.9">
         DI SẢN VĂN HÓA SỐ VIỆT NAM
       </text>
     </g>
 
-    <!-- Tiêu đề chính -->
-    <text x="56" y="128" font-family="Georgia, 'Noto Serif', serif" font-size="50" font-weight="700" fill="url(#goldGrad)" letter-spacing="1">
+    <!-- Tiêu đề chính hiệu ứng nổi 3D (Extruded Gold Relief) -->
+    <text x="54" y="123" font-family="'Noto Serif', Georgia, serif" font-size="49" font-weight="700" fill="#451A03" opacity="0.85" letter-spacing="0.6">
+      Cò Em — Việt Phục Remix
+    </text>
+    <text x="52" y="120" font-family="'Noto Serif', Georgia, serif" font-size="49" font-weight="700" fill="url(#gold3D)" letter-spacing="0.6">
       Cò Em — Việt Phục Remix
     </text>
 
-    <!-- Đường gạch trang trí chạy ánh sáng -->
-    <rect x="56" y="146" width="420" height="3" rx="1.5" fill="#10b981" fill-opacity="0.3" />
-    <rect x="56" y="146" width="130" height="3" rx="1.5" fill="url(#goldGrad)">
-      <animate attributeName="x" values="56;346;56" dur="4.8s" repeatCount="indefinite" />
+    <!-- Thanh ánh sáng vàng hổ phách trượt -->
+    <rect x="52" y="137" width="470" height="3.5" rx="1.75" fill="#047857" fill-opacity="0.45" />
+    <rect x="52" y="137" width="145" height="3.5" rx="1.75" fill="url(#gold3D)" filter="url(#glowSoft)">
+      <animate attributeName="x" values="52;377;52" dur="4.6s" repeatCount="indefinite" />
     </rect>
 
-    <!-- Mô tả -->
-    <text x="56" y="184" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18.5" font-weight="500" fill="#ecfdf5">
-      Khám phá cổ phục &amp; sắc phục 54 dân tộc Việt Nam qua kể chuyện văn hóa,
+    <!-- Mô tả ngắn gọn súc tích -->
+    <text x="52" y="176" font-family="'Be Vietnam Pro', system-ui, -apple-system, sans-serif" font-size="17.5" font-weight="500" fill="#FDFBF7">
+      Khám phá cổ phục &amp; sắc phục 54 dân tộc qua kể chuyện văn hóa,
     </text>
-    <text x="56" y="210" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18.5" font-weight="500" fill="#d1fae5">
-      phối đồ 2D toán học, bóc tách 3D và thử đồ AI thời gian thực.
+    <text x="52" y="202" font-family="'Be Vietnam Pro', system-ui, -apple-system, sans-serif" font-size="17.5" font-weight="500" fill="#D1FAE5">
+      phối đồ 2D toán học, bóc tách lớp áo 3D &amp; thử đồ Gemini AI.
     </text>
-    <text x="56" y="240" font-family="Georgia, 'Noto Serif', serif" font-style="italic" font-size="15" fill="#fcd34d">
+    <text x="52" y="232" font-family="'Noto Serif', Georgia, serif" font-style="italic" font-size="15.5" fill="#FBBF24">
       "Gìn giữ cốt cách xưa — Tự do thấu hiểu nay"
     </text>
 
-    <!-- 4 thẻ số liệu thực tế -->
-    <g transform="translate(56, 266)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-      <g transform="translate(0, 0)">
-        <rect width="156" height="42" rx="11" fill="#ffffff" fill-opacity="0.08" stroke="#fcd34d" stroke-opacity="0.35" />
-        <text x="16" y="20" font-size="14" font-weight="800" fill="#fde68a">72 Trang Phục</text>
-        <text x="16" y="34" font-size="10.5" fill="#a7f3d0">23 nhóm văn hóa</text>
+    <!-- 4 THẺ CHỈ SỐ 3D CÓ ĐỘ DÀY ĐẾ & ÁNH SÁNG ĐỈNH -->
+    <g transform="translate(52, 260)" font-family="'Be Vietnam Pro', system-ui, -apple-system, sans-serif">
+      <!-- Thẻ 1: Amber Gold 3D -->
+      <g transform="translate(0, 0)" filter="url(#drop3D)">
+        <rect x="0" y="6" width="160" height="58" rx="13" fill="#92400E" />
+        <rect x="0" y="0" width="160" height="58" rx="13" fill="url(#cardSurface)" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="1.2" />
+        <line x1="14" y1="1.5" x2="146" y2="1.5" stroke="#FEF3C7" stroke-opacity="0.45" stroke-width="1.2" />
+        <text x="15" y="25" font-size="15" font-weight="800" fill="#FBBF24">72 Trang Phục</text>
+        <text x="15" y="43" font-size="11.5" fill="#CBD5E1">23 nhóm văn hóa</text>
       </g>
-      <g transform="translate(172, 0)">
-        <rect width="156" height="42" rx="11" fill="#ffffff" fill-opacity="0.08" stroke="#34d399" stroke-opacity="0.35" />
-        <text x="16" y="20" font-size="14" font-weight="800" fill="#6ee7b7">54 Dân Tộc</text>
-        <text x="16" y="34" font-size="10.5" fill="#a7f3d0">Sổ Thông Hành Triện Son</text>
+
+      <!-- Thẻ 2: Son Đông Hồ & Triện Son 3D -->
+      <g transform="translate(174, 0)" filter="url(#drop3D)">
+        <rect x="0" y="6" width="166" height="58" rx="13" fill="#7F1D1D" />
+        <rect x="0" y="0" width="166" height="58" rx="13" fill="url(#cardSurface)" stroke="#DC2626" stroke-opacity="0.75" stroke-width="1.2" />
+        <line x1="14" y1="1.5" x2="152" y2="1.5" stroke="#FCA5A5" stroke-opacity="0.4" stroke-width="1.2" />
+        <text x="15" y="25" font-size="15" font-weight="800" fill="#FCA5A5">54 Dân Tộc</text>
+        <text x="15" y="43" font-size="11.5" fill="#CBD5E1">Sổ Thông Hành Triện Son</text>
       </g>
-      <g transform="translate(344, 0)">
-        <rect width="156" height="42" rx="11" fill="#ffffff" fill-opacity="0.08" stroke="#38bdf8" stroke-opacity="0.35" />
-        <text x="16" y="20" font-size="14" font-weight="800" fill="#7dd3fc">34 Tỉnh Thành</text>
-        <text x="16" y="34" font-size="10.5" fill="#a7f3d0">Bản đồ QĐ 19/2025</text>
+
+      <!-- Thẻ 3: Emerald Jade 3D -->
+      <g transform="translate(354, 0)" filter="url(#drop3D)">
+        <rect x="0" y="6" width="160" height="58" rx="13" fill="#064E3B" />
+        <rect x="0" y="0" width="160" height="58" rx="13" fill="url(#cardSurface)" stroke="#10B981" stroke-opacity="0.75" stroke-width="1.2" />
+        <line x1="14" y1="1.5" x2="146" y2="1.5" stroke="#A7F3D0" stroke-opacity="0.45" stroke-width="1.2" />
+        <text x="15" y="25" font-size="15" font-weight="800" fill="#34D399">34 Tỉnh Thành</text>
+        <text x="15" y="43" font-size="11.5" fill="#CBD5E1">Bản đồ QĐ 19/2025</text>
       </g>
-      <g transform="translate(516, 0)">
-        <rect width="184" height="42" rx="11" fill="#ffffff" fill-opacity="0.08" stroke="#c084fc" stroke-opacity="0.35" />
-        <text x="16" y="20" font-size="14" font-weight="800" fill="#e9d5ff">2D · 3D · Gemini AI</text>
-        <text x="16" y="34" font-size="10.5" fill="#a7f3d0">Full-stack Express &amp; Firebase</text>
+
+      <!-- Thẻ 4: Đất Nung & 3D Tech -->
+      <g transform="translate(528, 0)" filter="url(#drop3D)">
+        <rect x="0" y="6" width="176" height="58" rx="13" fill="#7C2D12" />
+        <rect x="0" y="0" width="176" height="58" rx="13" fill="url(#cardSurface)" stroke="#C2410C" stroke-opacity="0.85" stroke-width="1.2" />
+        <line x1="14" y1="1.5" x2="162" y2="1.5" stroke="#FDBA74" stroke-opacity="0.45" stroke-width="1.2" />
+        <text x="15" y="25" font-size="15" font-weight="800" fill="#FDBA74">2D · 3D · Gemini AI</text>
+        <text x="15" y="43" font-size="11.5" fill="#CBD5E1">Express SQLite &amp; Firestore</text>
       </g>
     </g>
 
-    <!-- Viền khung ánh kim -->
-    <rect x="1" y="1" width="1198" height="338" rx="21" fill="none" stroke="url(#goldGrad)" stroke-opacity="0.35" stroke-width="1.5" />
+    <!-- =================================================================== -->
+    <!-- 3. SÂN KHẤU 3D BÊN PHẢI: TRỐNG ĐỒNG + BỆ ĐỠ ISOMETRIC + CÒ EM 3D    -->
+    <!-- =================================================================== -->
+
+    <!-- Vòng Trống Đồng 3D nghiêng phối cảnh phía sau Cò Em -->
+    <g transform="translate(968, 175)">
+      <g transform="scale(1, 0.88) rotate(-8)">
+        <g opacity="0.38" stroke="#FBBF24" fill="none">
+          <circle r="158" stroke-width="1.4" stroke-dasharray="8 8" />
+          <circle r="132" stroke-width="1.1" stroke-dasharray="3 6" />
+          <circle r="102" stroke-width="2" stroke-dasharray="16 6" />
+          <circle r="72" stroke-width="1.2" stroke-dasharray="4 5" />
+          <polygon points="0,-56 12,-17 53,-17 20,7 32,47 0,23 -32,47 -20,7 -53,-17 -12,-17" stroke-width="1.4" opacity="0.8" />
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite" />
+        </g>
+      </g>
+    </g>
+
+    <!-- Khối Triện Son 3D lơ lửng góc trên phải -->
+    <g transform="translate(1105, 58)" filter="url(#drop3D)">
+      <animateTransform attributeName="transform" type="translate" values="1105,58; 1105,49; 1105,58" dur="4.2s" repeatCount="indefinite" />
+      <!-- Mặt bên phải 3D -->
+      <polygon points="36,10 46,4 46,38 36,44" fill="#7F1D1D" />
+      <!-- Mặt trên 3D -->
+      <polygon points="0,10 10,4 46,4 36,10" fill="#F87171" />
+      <!-- Mặt chính -->
+      <rect x="0" y="10" width="36" height="34" rx="4" fill="url(#seal3D)" stroke="#FCA5A5" stroke-width="0.9" />
+      <rect x="4" y="14" width="28" height="26" rx="2" fill="none" stroke="#FEF3C7" stroke-width="1" stroke-opacity="0.85" />
+      <text x="18" y="26" text-anchor="middle" font-family="'Noto Serif', Georgia, serif" font-size="9.5" font-weight="700" fill="#FEF3C7">VIỆT</text>
+      <text x="18" y="36.5" text-anchor="middle" font-family="'Noto Serif', Georgia, serif" font-size="9.5" font-weight="700" fill="#FEF3C7">PHỤC</text>
+    </g>
+
+    <!-- Khối thẻ Khăn Rằn / 3D Gem lơ lửng bên trái Cò Em -->
+    <g transform="translate(788, 128)" filter="url(#drop3D)">
+      <animateTransform attributeName="transform" type="translate" values="788,128; 788,118; 788,128" dur="3.8s" repeatCount="indefinite" />
+      <!-- Khối lục giác 3D Ngọc Lục Bảo -->
+      <polygon points="22,0 44,12 22,24 0,12" fill="#34D399" />
+      <polygon points="0,12 22,24 22,46 0,34" fill="#059669" />
+      <polygon points="44,12 22,24 22,46 44,34" fill="#064E3B" />
+      <polygon points="22,3 39,12 22,21 5,12" fill="#A7F3D0" opacity="0.38" />
+    </g>
+
+    <!-- BỆ ĐỠ ISOMETRIC 3D DƯỚI CHÂN CÒ EM -->
+    <g transform="translate(968, 304)" filter="url(#drop3D)">
+      <!-- Bóng hắt dưới bệ -->
+      <ellipse cx="0" cy="30" rx="146" ry="28" fill="#020617" opacity="0.6" filter="url(#groundBlur)" />
+      <!-- Thành dày 3D của bệ -->
+      <path d="M -138,0 L -138,20 A 138,34 0 0 0 138,20 L 138,0 Z" fill="url(#pedestalSide)" />
+      <!-- Mặt trên bệ 3D Ngọc Bích -->
+      <ellipse cx="0" cy="0" rx="138" ry="34" fill="url(#pedestalTop)" stroke="#FBBF24" stroke-width="2" />
+      <!-- Vòng khảm vàng đồng trên mặt bệ -->
+      <ellipse cx="0" cy="0" rx="116" ry="27" fill="none" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="6 4" />
+      <ellipse cx="0" cy="0" rx="88" ry="19" fill="#080E1A" fill-opacity="0.35" stroke="#34D399" stroke-opacity="0.45" stroke-width="1" />
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- 4. NHÂN VẬT CÒ EM RENDER 3D ĐỘI NÓN LÁ & VẪY CÁNH CHÀO              -->
+    <!-- =================================================================== -->
+    <g transform="translate(806, 42) scale(0.70)">
+      <!-- Bóng tiếp xúc chân Cò Em trên bệ 3D -->
+      <ellipse cx="235" cy="374" rx="92" ry="13" fill="#020617" opacity="0.45" filter="url(#groundBlur)" />
+
+      <!-- LÔNG ĐUÔI PHÍA SAU (NAVY 3D) -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0 285 230; 3 285 230; 0 285 230" dur="2.8s" repeatCount="indefinite" />
+        <path d="M 280 230 Q 330 255, 365 282 Q 338 288, 305 272 Q 288 255, 280 230 Z" fill="url(#coNavy3D)" filter="url(#soft3D)" />
+        <path d="M 285 240 Q 325 262, 355 278" stroke="#34D399" stroke-width="1.1" opacity="0.4" fill="none" />
+        <path d="M 285 220 Q 340 240, 375 264 Q 345 272, 310 255 Q 295 240, 285 220 Z" fill="url(#coNavy3D)" />
+        <path d="M 290 228 Q 335 248, 365 260" stroke="#38BDF8" stroke-width="1.2" opacity="0.45" fill="none" />
+        <path d="M 288 210 Q 345 225, 378 245 Q 350 255, 312 240 Q 298 225, 288 210 Z" fill="url(#coNavy3D)" />
+        <path d="M 275 205 Q 315 220, 335 238 Q 308 242, 280 228 Z" fill="#FDFBF7" opacity="0.9" />
+      </g>
+
+      <!-- ĐÔI CHÂN DÀI VÀNG HỔ PHÁCH 3D -->
+      <g>
+        <!-- Chân phải -->
+        <g opacity="0.9">
+          <path d="M 268 258 L 285 310 L 298 365" stroke="url(#coLeg3D)" stroke-width="5.5" stroke-linecap="round" fill="none" />
+          <path d="M 269 260 L 284 310 L 297 364" stroke="#FEF08A" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.8" />
+          <ellipse cx="285" cy="310" rx="4.8" ry="4.2" fill="#D97706" />
+          <ellipse cx="284.5" cy="309" rx="2.5" ry="2" fill="#FEF08A" />
+          <path d="M 298 365 Q 280 368, 258 370 Q 252 373, 260 376 Q 278 375, 296 369 Z" fill="#D97706" />
+          <path d="M 298 365 Q 284 376, 266 384 Q 262 388, 272 389 Q 288 384, 300 372 Z" fill="#F59E0B" />
+          <path d="M 298 365 Q 312 376, 326 385 Q 334 386, 336 380 Q 324 374, 302 366 Z" fill="#D97706" />
+          <path d="M 298 365 Q 315 368, 330 372 Q 335 370, 328 366 Q 314 364, 298 365 Z" fill="#B45309" />
+        </g>
+        <!-- Chân trái -->
+        <g>
+          <path d="M 232 262 L 230 310 L 226 362" stroke="url(#coLeg3D)" stroke-width="6.5" stroke-linecap="round" fill="none" />
+          <path d="M 231 264 L 229 310 L 225 360" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.9" />
+          <ellipse cx="230" cy="310" rx="5.5" ry="4.8" fill="#F59E0B" />
+          <ellipse cx="229" cy="308.5" rx="3" ry="2.2" fill="#FFFFFF" />
+          <circle cx="231" cy="311" r="1.5" fill="#B45309" />
+          <path d="M 226 362 Q 206 366, 182 368 Q 174 371, 184 374 Q 205 373, 222 366 Z" fill="#D97706" />
+          <path d="M 226 362 Q 204 376, 178 386 Q 172 390, 182 392 Q 204 386, 226 368 Z" fill="#F59E0B" />
+          <path d="M 224 363 Q 204 376, 184 384" stroke="#FFFFFF" stroke-width="1.6" fill="none" />
+          <path d="M 178 386 Q 170 388, 168 392 Q 174 393, 182 390 Z" fill="#78350F" />
+          <path d="M 226 362 Q 235 376, 245 388 Q 252 391, 252 384 Q 244 374, 230 364 Z" fill="#D97706" />
+          <path d="M 226 362 Q 238 368, 255 374 Q 260 371, 252 366 Q 238 363, 226 362 Z" fill="#B45309" />
+        </g>
+      </g>
+
+      <!-- THÂN BỤNG 3D NHỊP THỞ -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.2s" repeatCount="indefinite" />
+        <path d="M 178 152 Q 164 196, 182 242 Q 202 276, 238 274 Q 252 280, 268 272 Q 284 252, 282 218 Q 278 172, 250 135 Z" fill="#CBD5E1" opacity="0.55" />
+        <path d="M 180 150 Q 166 192, 184 238 Q 202 272, 238 270 Q 252 276, 266 268 Q 282 248, 280 216 Q 276 170, 248 132 Z" fill="url(#coBody3D)" filter="url(#soft3D)" />
+        <path d="M 180 150 Q 170 185, 185 220 Q 205 250, 235 250 Q 215 220, 205 180 Q 200 155, 180 150 Z" fill="#FFFFFF" opacity="0.88" />
+        <path d="M 195 210 Q 185 235, 205 242" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7" />
+        <path d="M 215 230 Q 208 252, 228 258" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7" />
+        <path d="M 180 150 Q 166 192, 184 238 Q 192 255, 205 265" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" fill="none" opacity="0.95" />
+
+        <!-- CÁNH PHẢI GẬP BÊN HÔNG -->
+        <g>
+          <path d="M 252 210 Q 282 228, 320 252 Q 324 245, 315 235 Q 288 218, 262 202 Z" fill="url(#coNavy3D)" />
+          <path d="M 262 202 Q 295 220, 330 242 Q 334 235, 324 224 Q 298 206, 270 192 Z" fill="url(#coNavy3D)" />
+          <path d="M 270 192 Q 302 206, 335 226 Q 338 218, 326 208 Q 302 190, 278 180 Z" fill="url(#coNavy3D)" />
+        </g>
+        <path d="M 226 130 Q 210 168, 215 200 Q 222 220, 240 218 Q 252 226, 268 216 Q 280 222, 294 208 Q 306 192, 302 165 Q 294 135, 258 125 Z" fill="url(#coBody3D)" filter="url(#soft3D)" />
+        <path d="M 228 178 Q 250 196, 278 188" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round" fill="none" />
+        <path d="M 230 176 Q 250 194, 278 186" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" fill="none" />
+        <path d="M 252 162 Q 272 178, 296 168" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round" fill="none" />
+
+        <!-- CÁNH TRÁI VẪY CHÀO -->
+        <path d="M 180 148 Q 164 186, 178 226 Q 198 214, 216 192 Q 224 165, 218 144 Z" fill="url(#coBody3D)" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="0 186 150; -6 186 150; 0 186 150" dur="2.2s" repeatCount="indefinite" />
+          <path d="M 225 142 L 160 146 L 76 154 L 28 168 Q 18 178, 16 186 Q 18 192, 34 192 Q 24 202, 24 210 Q 28 216, 50 212 Q 40 224, 44 232 Q 52 236, 74 228 Q 66 242, 74 250 Q 86 252, 106 240 Q 102 254, 114 260 Q 128 258, 144 244 Q 144 256, 158 258 Q 172 252, 184 238 Q 186 246, 198 246 Q 210 238, 218 222 L 225 210 Z" fill="url(#coNavy3D)" />
+          <path d="M 85 168 Q 45 178, 20 186" stroke="#38BDF8" stroke-width="1.4" opacity="0.65" fill="none" />
+          <path d="M 100 178 Q 55 196, 30 210" stroke="#38BDF8" stroke-width="1.4" opacity="0.65" fill="none" />
+          <path d="M 118 188 Q 75 214, 50 230" stroke="#38BDF8" stroke-width="1.3" opacity="0.6" fill="none" />
+          <path d="M 136 196 Q 100 226, 80 246" stroke="#38BDF8" stroke-width="1.2" opacity="0.55" fill="none" />
+          <path d="M 225 142 Q 186 146, 140 144 Q 90 146, 50 156 Q 28 164, 28 168 Q 42 178, 62 178 Q 82 188, 106 188 Q 126 198, 150 198 Q 170 206, 192 206 Q 214 212, 225 208 Z" fill="url(#coBody3D)" />
+          <path d="M 52 162 Q 86 172, 126 174 Q 166 176, 206 180" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" fill="none" opacity="0.95" />
+          <path d="M 186 146 Q 130 144, 48 158" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" fill="none" opacity="0.95" />
+        </g>
+      </g>
+
+      <!-- CỔ, ĐẦU, MẮT, MỎ VÀNG & NÓN LÁ -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0 235 135; 2.2 235 135; 0 235 135" dur="3.8s" repeatCount="indefinite" />
+        <!-- Cổ S-curve -->
+        <path d="M 186 156 Q 198 128, 216 98 L 240 90 Q 252 114, 260 142 L 224 142 Q 204 146, 186 156 Z" fill="url(#coNeck3D)" filter="url(#soft3D)" />
+        <path d="M 188 154 Q 198 128, 218 96" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" fill="none" opacity="0.95" />
+
+        <!-- Lông gáy -->
+        <path d="M 252 38 Q 275 36, 282 46 Q 268 52, 256 50 Z" fill="#FFFFFF" />
+        <path d="M 256 50 Q 282 52, 285 64 Q 266 68, 252 64 Z" fill="#F1F5F9" />
+        <path d="M 250 64 Q 275 70, 276 80 Q 258 82, 246 76 Z" fill="#E2E8F0" />
+
+        <!-- Đầu -->
+        <path d="M 200 62 Q 208 26, 242 24 Q 260 24, 266 36 Q 274 38, 272 52 Q 268 66, 262 72 Q 258 90, 240 102 Q 216 110, 200 90 Z" fill="url(#coBody3D)" filter="url(#soft3D)" />
+        <ellipse cx="236" cy="46" rx="24" ry="16" fill="#FFFFFF" opacity="0.65" />
+
+        <!-- Mỏ vàng 3D bóng bẩy -->
+        <path d="M 208 72 Q 174 84, 146 112 Q 178 114, 230 84 Q 220 76, 208 72 Z" fill="#4C0519" />
+        <path d="M 186 106 Q 200 90, 214 88 Q 222 95, 208 102 Q 194 108, 186 106 Z" fill="#F43F5E" />
+        <ellipse cx="204" cy="94" rx="4" ry="2.5" fill="#FDA4AF" />
+        <path d="M 204 64 Q 168 72, 144 110 Q 166 98, 214 74 Q 208 68, 204 64 Z" fill="url(#coBeakUpper3D)" filter="url(#soft3D)" />
+        <path d="M 202 66 Q 172 74, 148 106" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" fill="none" opacity="0.95" />
+        <ellipse cx="198" cy="71" rx="2.5" ry="1.2" fill="#78350F" transform="rotate(-12 198 71)" />
+        <path d="M 166 114 Q 196 112, 234 84 Q 226 94, 218 100 Q 196 112, 166 114 Z" fill="url(#coBeakLower3D)" />
+        <path d="M 228 78 Q 236 82, 240 90" stroke="#B45309" stroke-width="2.8" stroke-linecap="round" fill="none" />
+
+        <!-- Đôi mắt long lanh -->
+        <g>
+          <path d="M 194 40 Q 206 35, 218 42" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" fill="none" />
+          <ellipse cx="208" cy="54" rx="10" ry="15" fill="#FFFFFF" filter="url(#soft3D)" transform="rotate(-6 208 54)" />
+          <ellipse cx="207" cy="52" rx="7.2" ry="10" fill="#0F172A" />
+          <ellipse cx="206.5" cy="52" rx="6.5" ry="9" fill="#1E293B" />
+          <path d="M 203 56 Q 207 60, 211 56" stroke="#D97706" stroke-width="1.4" fill="none" opacity="0.85" />
+          <circle cx="204.5" cy="46" r="3.2" fill="#FFFFFF" />
+          <circle cx="209" cy="56" r="1.6" fill="#FFFFFF" opacity="0.88" />
+          <circle cx="204" cy="54" r="0.9" fill="#FEF08A" />
+          <path d="M 196 36 Q 208 30, 222 36" stroke="#0F172A" stroke-width="3.2" stroke-linecap="round" fill="none" />
+        </g>
+        <g>
+          <ellipse cx="236" cy="52" rx="9.5" ry="14" fill="#FFFFFF" filter="url(#soft3D)" transform="rotate(4 236 52)" />
+          <ellipse cx="234.5" cy="50" rx="6.8" ry="9.5" fill="#0F172A" />
+          <ellipse cx="234" cy="50" rx="6" ry="8.5" fill="#1E293B" />
+          <path d="M 230 54 Q 234 58, 238 54" stroke="#D97706" stroke-width="1.4" fill="none" opacity="0.85" />
+          <circle cx="232" cy="45" r="3.0" fill="#FFFFFF" />
+          <circle cx="236.5" cy="54" r="1.5" fill="#FFFFFF" opacity="0.88" />
+          <path d="M 226 33 Q 238 28, 248 34" stroke="#0F172A" stroke-width="3.2" stroke-linecap="round" fill="none" />
+        </g>
+
+        <!-- Nón lá truyền thống 3D -->
+        <g transform="translate(198, 2)">
+          <ellipse cx="35" cy="34" rx="30" ry="4" fill="#0F172A" opacity="0.18" />
+          <path d="M 35 2 L 68 33 Q 35 41, 2 33 Z" fill="url(#nonLa3D)" filter="url(#soft3D)" />
+          <ellipse cx="35" cy="33" rx="33" ry="6.5" fill="none" stroke="#B45309" stroke-width="0.9" />
+          <ellipse cx="35" cy="27" rx="26" ry="5.2" fill="none" stroke="#D97706" stroke-width="0.8" />
+          <ellipse cx="35" cy="21" rx="19" ry="4.0" fill="none" stroke="#FEF08A" stroke-width="0.8" />
+          <ellipse cx="35" cy="15" rx="13" ry="2.8" fill="none" stroke="#FEF08A" stroke-width="0.8" />
+          <ellipse cx="35" cy="9" rx="7" ry="1.6" fill="none" stroke="#FEF08A" stroke-width="0.8" />
+          <path d="M 35 3 L 35 36" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.85" />
+          <circle cx="35" cy="2.5" r="2.2" fill="#B45309" />
+        </g>
+      </g>
+    </g>
+
+    <!-- Hạt sáng đom đóm 3D bay quanh Cò Em -->
+    <g fill="#FEF3C7" filter="url(#glowSoft)">
+      <circle cx="810" cy="72" r="2.6">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="3.1s" repeatCount="indefinite" />
+        <animate attributeName="cy" values="72;58;72" dur="4.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1115" cy="162" r="2.8">
+        <animate attributeName="opacity" values="0.95;0.2;0.95" dur="2.9s" repeatCount="indefinite" />
+        <animate attributeName="cy" values="162;148;162" dur="4.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="848" cy="260" r="2.2" fill="#34D399">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1090" cy="275" r="2.4" fill="#FBBF24">
+        <animate attributeName="opacity" values="1;0.3;1" dur="3.4s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Viền khung ánh kim 3D -->
+    <rect x="1.5" y="1.5" width="1197" height="377" rx="22.5" fill="none" stroke="url(#gold3D)" stroke-opacity="0.45" stroke-width="1.8" />
   </g>
 </svg>
