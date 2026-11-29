@@ -117,7 +117,7 @@
     </g>
 
     <!-- CÒ EM NGUYÊN BẢN TỪ APP (KÍCH THƯỚC NHỎ GỌN CÂN ĐỐI 228x228) -->
-    <svg x="866" y="70" width="228" height="228" viewBox="0 0 400 400" class="co-mascot co-mascot--anim">
+    <svg x="866" y="70" width="228" height="228" viewBox="0 0 400 400" overflow="visible" class="co-mascot co-mascot--anim">
       
       
       <defs>

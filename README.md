@@ -184,7 +184,7 @@ Nhờ tách biệt hoàn toàn lớp dữ liệu và giao diện, việc bổ su
 <br />
 
 <sub>
-  <strong>Cò Em — Việt Phục Remix</strong> · Dẫn dắt bởi Cò Em · Ngọc Lục Bảo <code>#047857</code> &amp; Hổ Phách Lúa Chín <code>#F59E0B</code> &amp; Đêm Phương Nam <code>#080E1A</code><br />
+  <strong>Cò Em — Việt Phục Remix</strong> · Dẫn dắt bởi Cò Em<br />
   <a href="#đội-ngũ-phát-triển-team">Đội ngũ phát triển</a> · <a href="#1-tổng-quan--tính-năng-nổi-bật">Tính năng</a> · <a href="#2-kiến-trúc-hệ-thống--bảo-mật">Kiến trúc</a> · <a href="#4-hướng-dẫn-cài-đặt--khởi-chạy">Cài đặt</a>
 </sub>
 
